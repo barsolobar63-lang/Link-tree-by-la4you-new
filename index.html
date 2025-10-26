@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LA4YOU67 | LinkTree</title>
+  <style>
+    /* ====== STYLE LOADING ====== */
+    #loading {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: #0d0d0d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      flex-direction: column;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 5px solid #444;
+      border-top: 5px solid #00bcd4;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    /* ====== STYLE HALAMAN ====== */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('Foto.jpg') no-repeat center center/cover;
+      color: red;
+      display: none; /* sembunyikan dulu sampai loading selesai */
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      backdrop-filter: blur(6px) brightness(0.9);
+      text-align: center;
+      padding: 20px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #00bcd4;
+      margin-bottom: 15px;
+      box-shadow: 0 0 15px #00bcd4;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 10px 0 5px;
+    }
+
+    p {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 30px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+      max-width: 350px;
+    }
+
+    .link {
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid #00bcd4;
+      color: white;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 30px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .link:hover {
+      background: #00bcd4;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <!-- LOADING -->
+  <div id="loading">
+    <div class="spinner"></div>
+    <p>Memuat halaman LA4YOU67...</p>
+  </div>
+
+  <!-- HALAMAN UTAMA -->
+  <div class="container">
+    <div class="profile">
+      <img src="Foto.jpg" alt="LA4YOU67">
+      <h1>LA4YOU67</h1>
+      <p>Creator | Designer | Developer</p>
+    </div>
+
+    <div class="links">
+      <a class="link" href="https://wa.me/6283187704856">💬 WhatsApp</a>
+      <a class="link" href="https://instagram.com/la4you67">📸 Instagram</a>
+      <a class="link" href="https://t.me/la4you67">📲 Telegram</a>
+      <a class="link" href="https://linktr.ee/la4you67">🌐 LinkTree</a>
+    </div>
+
+    <footer>
+      © 2025 LA4YOU67 | All Rights Reserved
+    </footer>
+  </div>
+
+  <script>
+    // Efek loading: setelah 3 detik tampilkan halaman
+    window.onload = function() {
+      setTimeout(function() {
+        document.getElementById("loading").style.display = "none";
+        document.body.style.display = "block";
+      }, 2000);
+    };
+  </script>
+</body>
+</html>
